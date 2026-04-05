@@ -1,0 +1,16 @@
+node_modules/
+.pnpm-store/
+dist/
+.next/
+out/
+build/
+*.local
+.env*.local
+
+.DS_Store
+*.log
+
+.idea/
+.vscode/
+*.swp
+*.swo
