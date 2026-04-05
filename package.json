@@ -18,7 +18,10 @@
     "depgraph": "node scripts/depgraph.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "ci": "just ci",
+    "ci:deploy": "just deploy",
+    "ci:dry-deploy": "DRY_RUN=1 just deploy"
   },
   "devDependencies": {
     "@biomejs/biome": "^2",
